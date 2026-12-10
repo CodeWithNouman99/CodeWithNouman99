@@ -23,10 +23,6 @@
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CodeWithNouman99&show_icons=true&bg_color=12110F&title_color=EFE8D8&icon_color=FF6A3D&text_color=A39C8E&border_color=EFE8D8&border_radius=10"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeWithNouman99&layout=compact&bg_color=12110F&title_color=EFE8D8&icon_color=FF6A3D&text_color=A39C8E&border_color=EFE8D8&border_radius=10"/>
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=CodeWithNouman99&background=12110F&border=EFE8D8&border_radius=10&ring=FF6A3D&fire=FF6A3D&currStreakNum=EFE8D8&sideNums=EFE8D8&currStreakLabel=FF6A3D&sideLabels=A39C8E&dates=A39C8E&stroke=3A3630"/>
 </p>
 
